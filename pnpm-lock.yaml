@@ -33,14 +33,14 @@ importers:
         specifier: ^9.0.0
         version: 9.0.1(@prisma/client@6.19.3(prisma@6.19.3(typescript@5.9.3))(typescript@5.9.3))(@shopify/shopify-api@13.1.0)(@shopify/shopify-app-session-storage@5.0.1(@shopify/shopify-api@13.1.0))(prisma@6.19.3(typescript@5.9.3))
       cron-parser:
-        specifier: ^5.10.0
-        version: 5.10.0
+        specifier: ^5.10.6
+        version: 5.10.6
       flatpickr:
         specifier: ^4.6.13
         version: 4.6.13
       isbot:
-        specifier: ^5.1.31
-        version: 5.2.2
+        specifier: ^5.2.3
+        version: 5.2.3
       prisma:
         specifier: ^6.16.3
         version: 6.19.3(typescript@5.9.3)
@@ -1908,8 +1908,8 @@ packages:
       typescript:
         optional: true
 
-  cron-parser@5.10.0:
-    resolution: {integrity: sha512-izNAxJyRWUP8ljBoDSub5WyrVOUlT4SLGShswE7eoRBpp6QUsSycYxLBMJlbshgPBMcPT/nrfgjNY2918ayv2A==}
+  cron-parser@5.10.6:
+    resolution: {integrity: sha512-kpoxgQyveO1l29nw+FWdvmotyV7eOSzGHQpxiXOEZIDOjqO1iR6kfgJ0PVHTuV26uBemKq3ppzma7dHFAG7viw==}
     engines: {node: '>=18'}
 
   cross-inspect@1.0.1:
@@ -2718,6 +2718,10 @@ packages:
 
   isbot@5.2.2:
     resolution: {integrity: sha512-iQcBXcd+Rv/pkubRyGh2utW2j1oPG5hZY6TUhVPpqK4G+o3IbxpJNx04hgksjc/N7GK5pEorUxDeg31cFgEk/w==}
+    engines: {node: '>=18'}
+
+  isbot@5.2.3:
+    resolution: {integrity: sha512-e8gGz3VzAuImtTMnB5PqNRRWGAswObTc+X+X5a8PttKT78VSSFec98w9ZwUoy6jJdlvJkVdLiN+WMgA8TewoZg==}
     engines: {node: '>=18'}
 
   isexe@2.0.0:
@@ -4967,7 +4971,7 @@ snapshots:
       dedent: 1.7.2
       es-module-lexer: 1.7.0
       exit-hook: 2.2.1
-      isbot: 5.2.2
+      isbot: 5.2.3
       jsesc: 3.0.2
       lodash: 4.18.1
       p-map: 7.0.7
@@ -5183,7 +5187,7 @@ snapshots:
       '@shopify/shopify-app-session-storage': 5.0.1(@shopify/shopify-api@13.1.0)
       '@shopify/storefront-api-client': 1.0.10
       compare-versions: 6.1.1
-      isbot: 5.2.2
+      isbot: 5.2.3
       react: 18.3.1
       react-dom: 18.3.1(react@18.3.1)
       react-router: 7.18.3(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
@@ -5844,7 +5848,7 @@ snapshots:
     optionalDependencies:
       typescript: 5.9.3
 
-  cron-parser@5.10.0:
+  cron-parser@5.10.6:
     dependencies:
       luxon: 3.7.2
 
@@ -6837,6 +6841,8 @@ snapshots:
   isarray@2.0.5: {}
 
   isbot@5.2.2: {}
+
+  isbot@5.2.3: {}
 
   isexe@2.0.0: {}
 
